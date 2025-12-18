@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Auto Workshop | Car Repair & Servicing</title>
+
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="script.js"></script>
+</head>
+
+<body>
+
+  <!-- =========================
+       HERO — TRUST + ACTION
+  ========================== -->
+  <!-- =========================
+     HERO — TRUST + ACTION
+========================== -->
+<header class="hero">
+  <div class="hero-bg"></div>
+
+  <div class="hero-container">
+    <h1 class="hero-title" data-site="name"></h1>
+
+    <p class="hero-tagline" data-site-static>
+      Car Repair &amp; Servicing
+    </p>
+
+    <p class="hero-area" data-site="area"></p>
+
+    <div class="hero-actions">
+      <a
+        class="btn btn-primary"
+        data-site-whatsapp
+        target="_blank"
+        rel="noopener"
+      >
+        WhatsApp Us
+      </a>
+
+      <a
+        class="btn btn-secondary"
+        data-site-phone
+      >
+        Call Now
+      </a>
+    </div>
+  </div>
+</header>
+
+ <!-- Floating WhatsApp -->
+<a
+  class="whatsapp-float"
+  data-site-whatsapp
+  aria-label="Chat on WhatsApp"
+  target="_blank"
+  rel="noopener"
+>
+  💬
+</a>
+
+
+  <!-- =========================
+     SECTION 2 — SERVICES
+========================= -->
+<section class="services">
+  <div class="services-bg"></div>
+
+  <div class="services-container">
+    <center><h2 class="services-title">Our Services</h2></center>
+
+  <div class="services-grid">
+  <div class="service-item">General Servicing</div>
+  <div class="service-item">Brake Repair</div>
+  <div class="service-item">Engine Diagnostics</div>
+  <div class="service-item">Aircond Service</div>
+  <div class="service-item">Suspension & Steering</div>
+  <div class="service-item">Alignment</div>
+  <div class="service-item">Balancing</div>
+  <div class="service-item">Oil & Filter Change</div>
+</div>
+    </div>
+  </div>
+</section>
+<!-- ============ section 3 ================ -->
+<section class="why-section">
+  <div class="why-inner">
+   <center> <h2 class="why-title">Why Choose Us</h2></center>
+
+    <div class="why-cards">
+      <div class="why-card">
+        <strong>Experienced mechanics</strong>
+        <span>Hands-on experience with Japanese and continental vehicles.</span>
+      </div>
+
+      <div class="why-card">
+        <strong>Transparent pricing</strong>
+        <span>Clear explanation before work begins. No surprise charges.</span>
+      </div>
+
+      <div class="why-card">
+        <strong>Quality parts used</strong>
+        <span>OEM or trusted aftermarket parts depending on your needs.</span>
+      </div>
+
+      <div class="why-card">
+        <strong>Trusted by local drivers</strong>
+        <span>Serving repeat customers from the surrounding area.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================
+  SECTION 4 — VISIT US (NO EMBED MAP)
+  2 cols (Row 1) + vehicle icons (Row 2)
+========================== -->
+<section class="location-section" id="location">
+  <div class="location-inner">
+    <h2 class="location-title">Location & Opening Hours</h2>
+
+    <!-- Row 1 -->
+    <div class="location-grid">
+
+      <!-- Left: 2 Photos -->
+      <div class="location-media">
+        <figure class="location-photo">
+          <img
+            src="./assets/bg/31-outside.webp"
+            alt="Workshop exterior"
+            loading="lazy"
+            decoding="async"
+          />
+        </figure>
+
+        <figure class="location-photo">
+          <img
+            src="./assets/bg/50-mech.webp"
+            alt="Inside the workshop"
+            loading="lazy"
+            decoding="async"
+          />
+        </figure>
+      </div>
+
+      <!-- Right: Cards -->
+      <div class="location-cards">
+
+        <!-- Card 1: Address + Google Maps link -->
+        <div class="location-card">
+  <h3 class="location-card-title">Address</h3>
+  <p id="site-address"></p>
+
+  <a
+    class="location-link"
+    data-site-maplink
+    target="_blank"
+    rel="noopener"
+  >
+    Open in Google Maps →
+  </a>
+</div>
+
+
+        <!-- Card 2: Hours -->
+        <div class="location-card">
+          <h3 class="location-card-title">Opening Hours</h3>
+
+          <p class="location-text">
+            <span data-site="hours.weekday">Mon–Sat 9:00 AM – 6:00 PM</span><br />
+            <span data-site="hours.closed">Sunday & Public Holidays: Closed</span>
+          </p>
+        </div>
+
+        <!-- Card 3: Actions -->
+        <div class="location-card location-card--actions">
+          <a class="btn btn-call" data-site-phone aria-label="Call workshop">
+            Call Workshop
+          </a>
+
+          <a
+            class="btn btn-whatsapp"
+            data-site-whatsapp
+            target="_blank"
+            rel="noopener"
+            aria-label="WhatsApp workshop"
+          >
+            WhatsApp Workshop
+          </a>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Row 2: Vehicles (quiet reassurance) -->
+    <div class="vehicle-strip" aria-label="Vehicles we service">
+      <div class="vehicle-item" title="MPV">
+        <img src="./assets/car/mpv.webp" alt="MPV" loading="lazy" decoding="async" />
+      </div>
+
+      <div class="vehicle-item" title="SUV">
+        <img src="./assets/car/suv.webp" alt="SUV" loading="lazy" decoding="async" />
+      </div>
+
+      <div class="vehicle-item" title="Sedan">
+        <img src="./assets/car/sedan.webp" alt="Sedan" loading="lazy" decoding="async" />
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+<!-- =========================
+     SECTION 5 — FOOTER
+========================== -->
+<footer class="footer-section">
+  <div class="footer-inner">
+
+    <!-- Primary footer content -->
+    <div class="footer-grid">
+
+      <!-- Identity -->
+      <div class="footer-col">
+        <strong data-site="name"></strong>
+        <p>
+          Car repair &amp; servicing<br>
+          <span data-site="area"></span>
+        </p>
+      </div>
+
+      <!-- Contact -->
+      <div class="footer-col">
+        <p>
+          Phone:
+          <a data-site-phone></a><br>
+          WhatsApp:
+          <a
+            data-site-whatsapp
+            target="_blank"
+            rel="noopener"
+          >
+            Chat on WhatsApp
+          </a>
+        </p>
+      </div>
+
+    </div>
+
+    <!-- Social verification -->
+    <div class="footer-social">
+      <a data-social="fb" target="_blank" rel="noopener" aria-label="Facebook">
+        <img src="./assets/fb.webp" alt="Facebook">
+      </a>
+
+      <a data-social="insta" target="_blank" rel="noopener" aria-label="Instagram">
+        <img src="./assets/insta.webp" alt="Instagram">
+      </a>
+
+      <a data-social="google" target="_blank" rel="noopener" aria-label="Google Business">
+        <img src="./assets/goog.webp" alt="Google">
+      </a>
+    </div>
+
+    <!-- Legal -->
+    <div class="footer-bottom">
+      © 2025 <span data-site="name"></span>. All rights reserved.
+    </div>
+
+  </div>
+</footer>
+
+
+
+  <script src="site-config.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
+

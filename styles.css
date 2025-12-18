@@ -1,0 +1,664 @@
+/* =========================
+   BASE RESET
+========================= */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, sans-serif;
+  color: #111;
+  background-color: #ffffff;
+  line-height: 1.5;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 2rem 1.25rem;
+}
+
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  background-image: url("assets/bg/23-mecwi.webp");
+  background-size: cover;
+  background-position: center;
+  z-index: 0;
+}
+
+.hero-bg::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+}
+
+/* =========================
+   HERO CONTENT
+========================= */
+
+.hero-container {
+  position: relative;
+  z-index: 1;
+  max-width: 560px;
+}
+
+.hero-title {
+  font-size: clamp(2rem, 5vw, 2.8rem);
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 0.5rem;
+}
+
+.hero-tagline {
+  font-size: 1.1rem;
+  color: #e5e5e5;
+  margin-bottom: 0.25rem;
+}
+
+.hero-area {
+  font-size: 0.95rem;
+  color: #cfcfcf;
+  margin-bottom: 2rem;
+}
+
+/* =========================
+   ACTIONS
+========================= */
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.8rem 1.4rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.btn-primary {
+  background-color: #00b14f; /* Grab-like green */
+  color: #ffffff;
+}
+
+.btn-secondary {
+  background-color: #ffffff;
+  color: #111111;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+}
+
+/* =========================
+   FLOATING WHATSAPP
+========================= */
+
+.whatsapp-float {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background-color: #25d366;
+  color: #ffffff;
+  font-size: 26px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  z-index: 999;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  animation: pulse 2.4s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.6);
+  }
+  70% {
+    box-shadow: 0 0 0 14px rgba(37, 211, 102, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+  }
+}
+/* =========================
+   SECTION 2 — SERVICES
+========================= */
+
+.services {
+  position: relative;
+  padding: 4rem 1.25rem;
+  background-color: #f7f7f7;
+}
+
+.services-bg {
+  position: absolute;
+  inset: 0;
+  background-image: url("assets/bg/25-oil.webp");
+  background-size: cover;
+  background-position: center;
+  opacity: 0.08;
+  pointer-events: none;
+}
+
+.services-container {
+  position: relative;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.services-title {
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+  color: #111;
+}
+
+/* Grid */
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+.service-item {
+  background: #ffffff;
+  padding: 1.25rem 1rem;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #111;
+  text-align: center;
+
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+}
+
+/* Mobile tightening */
+@media (max-width: 480px) {
+  .services {
+    padding: 3rem 1rem;
+  }
+}
+
+/* =========================
+   SECTION 3 — WHY CHOOSE US
+   Style: Confidence Rows
+========================= */
+
+/* =========================
+   SECTION 3 — WHY CHOOSE US
+   Style: Reassurance Cards
+========================= */
+
+.why-section {
+  position: relative;
+  padding: 80px 20px;
+  background:
+    linear-gradient(
+      rgba(255, 255, 255, 0.65),
+      rgba(255, 255, 255, 0.65)
+    ),
+    url("./assets/bg/33-cln.webp") center / cover no-repeat;
+}
+
+.why-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.why-title {
+  font-size: 28px;
+  font-weight: 600;
+  color: #111;
+  margin-bottom: 40px;
+}
+
+/* Cards grid */
+.why-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+/* Individual card */
+.why-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.why-card {
+  background: rgba(255,255,255,0.95);
+  padding: 28px 22px;
+  border-radius: 6px;
+  border: 1px solid rgba(0,0,0,0.08);
+  border-top: 3px solid #111;
+}
+
+.why-card strong {
+  display: block;
+  font-size: 15px;
+  font-weight: 600;
+  color: #111;
+  margin-bottom: 8px;
+}
+
+.why-card span {
+  font-size: 14px;
+  line-height: 1.5;
+  color: #444;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .why-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .why-cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+
+/* Mobile */
+@media (max-width: 900px) {
+  .why-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .why-section {
+    padding: 60px 16px;
+  }
+
+  .why-title {
+    font-size: 24px;
+  }
+
+  .why-cards {
+    grid-template-columns: 1fr;
+  }
+}
+/* ============== section 4 ================ */
+/* =========================
+   SECTION 4 — VISIT US
+   Style: Grounded / Trust
+========================= */
+
+.location-section {
+  position: relative;
+  padding: 100px 24px;
+  background:
+    linear-gradient(
+      rgba(15, 14, 26, 0.88),
+      rgba(15, 14, 26, 0.88)
+    ),
+    url("./assets/bg/s4.webp") center / cover no-repeat;
+  color: #ffffff;
+}
+
+/* Container */
+.location-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Title */
+.location-title {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 48px;
+  letter-spacing: -0.5px;
+}
+
+/* =========================
+   GRID LAYOUT
+========================= */
+
+.location-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 48px;
+  align-items: stretch;
+}
+
+/* =========================
+   LEFT — REAL PHOTOS
+========================= */
+
+.location-media {
+  display: grid;
+  grid-template-rows: 1fr 1fr;
+  gap: 20px;
+}
+
+.location-photo {
+  border-radius: 16px;
+  overflow: hidden;
+  background: #0c0b18;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+}
+
+.location-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* =========================
+   RIGHT — EQUAL HEIGHT CARDS
+========================= */
+
+.location-cards {
+  display: grid;
+  grid-template-rows: repeat(3, 1fr); /* equal height */
+  gap: 20px;
+}
+
+/* Card base */
+.location-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 16px;
+  padding: 26px;
+  backdrop-filter: blur(6px);
+}
+
+/* Card title */
+.location-card-title {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  opacity: 0.9;
+}
+
+/* Text */
+.location-text {
+  font-size: 15px;
+  line-height: 1.6;
+  opacity: 0.95;
+}
+
+/* Google Maps link */
+.location-link {
+  margin-top: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #8bb3ff;
+  text-decoration: none;
+}
+
+.location-link:hover {
+  text-decoration: underline;
+}
+
+/* =========================
+   ACTION CARD
+========================= */
+
+.location-card--actions {
+  gap: 14px;
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 18px;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 15px;
+  text-decoration: none;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.btn-call {
+  background: #111111;
+  color: #ffffff;
+}
+
+.btn-whatsapp {
+  background: #22c55e;
+  color: #ffffff;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.45);
+}
+
+/* =========================
+   VEHICLE STRIP (ROW 2)
+========================= */
+
+.vehicle-strip {
+  margin-top: 56px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 28px;
+  opacity: 0.85;
+}
+
+.vehicle-item {
+  width: 60px;
+}
+
+.vehicle-item img {
+  width: 100%;
+  height: auto;
+  filter: invert(1);
+  opacity: 0.7;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+  .location-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .location-media {
+    grid-template-rows: auto;
+  }
+
+  .location-photo {
+    height: 220px;
+  }
+
+  .location-cards {
+    grid-template-rows: auto;
+  }
+
+  .vehicle-item {
+    width: 48px;
+  }
+}
+
+@media (max-width: 520px) {
+  .location-title {
+    font-size: 26px;
+  }
+
+  .location-section {
+    padding: 72px 20px;
+  }
+
+  .vehicle-item {
+    width: 42px;
+  }
+}
+
+
+/* =========================
+   SECTION 5 — FOOTER
+========================= */
+
+.footer-section {
+  background: #111;
+  color: #fff;
+  padding: 40px 20px;
+}
+
+.footer-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  margin-bottom: 24px;
+}
+
+.footer-col strong {
+  display: block;
+  font-size: 15px;
+  margin-bottom: 8px;
+}
+
+.footer-col p {
+  font-size: 14px;
+  opacity: 0.85;
+}
+
+.footer-col a {
+  color: #fff;
+  text-decoration: underline;
+}
+
+.footer-bottom {
+  font-size: 13px;
+  opacity: 0.6;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+  .services-grid,
+  .why-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .location-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-title {
+    font-size: 32px;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+  }
+
+  .services-grid,
+  .why-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .location-actions {
+    flex-direction: column;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+}
+/* =========================
+   FOOTER SOCIAL ICONS
+========================= */
+
+.footer-social {
+  display: flex;
+  gap: 14px;               /* equal spacing */
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+/* Icon wrapper (normalises size) */
+.footer-social a {
+  width: 24px;
+  height: 24px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0.7;
+  transition: opacity 0.2s ease;
+}
+
+/* Icon image itself */
+.footer-social img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+/* Subtle hover (optional but fine) */
+.footer-social a:hover {
+  opacity: 1;
+}
+.hero-title,
+.footer-col strong {
+  word-break: break-word;
+}
+.location-block p {
+  max-width: 36ch;
+}
